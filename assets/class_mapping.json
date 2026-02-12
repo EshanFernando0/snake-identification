@@ -1,0 +1,30 @@
+{
+  "class_indices": {
+    "Ahaetulla": 0,
+    "Common Krait": 1,
+    "Common Rat Snake": 2,
+    "Indian cobra": 3,
+    "Indian python": 4,
+    "Mudu Karawala": 5,
+    "Paduru Haaldanda": 6,
+    "Russell's viper": 7,
+    "Saw-scaled Viper": 8,
+    "Sri Lankan green vine snake": 9,
+    "green pit viper": 10,
+    "green vine snake": 11
+  },
+  "class_names": [
+    "Ahaetulla",
+    "Common Krait",
+    "Common Rat Snake",
+    "Indian cobra",
+    "Indian python",
+    "Mudu Karawala",
+    "Paduru Haaldanda",
+    "Russell's viper",
+    "Saw-scaled Viper",
+    "Sri Lankan green vine snake",
+    "green pit viper",
+    "green vine snake"
+  ]
+}

@@ -1,0 +1,6 @@
+# Track large model files with Git LFS
+*.h5 filter=lfs diff=lfs merge=lfs
+*.keras filter=lfs diff=lfs merge=lfs
+
+# Strip notebook outputs on commit (requires nbstripout installed locally)
+*.ipynb filter=nbstripout
